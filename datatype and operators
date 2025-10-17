@@ -1,0 +1,143 @@
+     odd or even
+
+package data;
+
+public class Datatype {
+
+    public static void main(String[] args) {
+
+    int a=13;
+    int b=2;
+    int c=a%b;
+    System.out.println((c==0)?"even":"odd");
+    }
+}
+
+odd
+
+=== Code Execution Successful ===
+
+________________ x _______________
+
+      Length*breath
+
+
+package data;
+
+     public class datatype { 
+    public static void main(String[] args) {
+        int length=12;
+        int br=6;
+        int area=length*br;
+        System.out.println(area);
+    }
+}
+
+72
+
+=== Code Execution Successful ===
+
+
+______________ x ________________
+Length - breath :
+
+package data;
+
+     public class datatype{
+
+    public static void main(String[] args) {
+         int leng=52;
+         int brt=22;
+         int area=leng-brt;
+        System.out.println(area);
+
+    }
+}
+
+30
+
+=== Code Execution Successful ===
+
+________________ x ______________
+
+Odd or even :
+
+package data;
+
+
+   public class datatype{
+
+    public static void main(String[] args) {
+        int a=12;
+        int b=5;
+        int c=a%b;
+        System.out.println((c==0)?"odd":"even");
+    }
+}
+
+
+even
+
+=== Code Execution Successful ===
+
+
+____________ x _____________
+
+True or false :
+
+
+package data;
+
+
+   public class datatype{
+
+    public static void main(String[] args) {
+        int a=12;
+        int b=5;
+
+        System.out.println((a<=b)?"true":"false");
+    }
+}
+
+
+false
+
+=== Code Execution Successful ===
+
+
+____________ x ____________
+
+package data;
+
+
+   public class datatype{
+
+    public static void main(String[] args) {
+        int a=15;
+        int b=15;
+
+        System.out.println((a<b)&&(a>b));
+    }
+}
+
+____________ x ___________
+
+
+package data;
+
+
+   public class datatype{
+
+    public static void main(String[] args) {
+        int a=8;
+        int b=3;
+
+        System.out.println(a!=b);
+    }
+}
+
+true
+
+=== Code Execution Successful ===
+
+____________ x ___________
